@@ -22,6 +22,7 @@
 | 2023.12 ~ 2023.12 | 포텐데이 X 클로바 스튜디오 해커톤 | 연말 회고 서비스 | 프론트엔드 |
 | 2024.01 ~ 2024.12 | Qanda Internship | 수학 문제 검수 사이트 및 admin 페이지 개발 | 프론트엔드 |
 | 2025.01 ~ 2025.07 | Naver Cloud Internship | Video Ai 서비스 데이터 annotation tool 개발 | 프론트엔드 |
+| 2026.05 ~ 2026.11 | Naver Labs Internship | Robot Data Platform 개발 | 프론트엔드 |
 
 </div>
 
