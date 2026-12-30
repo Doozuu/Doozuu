@@ -22,6 +22,7 @@
 | 2024.01 ~ 2024.12 | Qanda Internship | 수학 문제 검수 사이트 및 admin 페이지 개발 | 프론트엔드 |
 | 2025.01 ~ 2025.07 | Naver Cloud Internship | Video Ai 서비스 데이터 annotation tool 개발 | 프론트엔드 |
 | 2026.05 ~ 2026.11 | Naver Labs Internship | Robot Data Platform 개발 | 프론트엔드 |
+| 2026.12 ~ ing | LG CNS AM Inspire Camp 8기 | 웹 풀스택 개발, 인프라, 클라우드 학습 | 풀스택 |
 
 </div>
 
